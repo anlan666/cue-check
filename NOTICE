@@ -1,0 +1,18 @@
+Cue Check is an original subtitle-version comparison and delivery-receipt tool.
+
+Scaffold provenance:
+  create-qorechain-dapp 0.14.0, fullstack-web template, network=testnet
+  https://github.com/qorechain/qorechain-sdk
+  The scaffold supplied the initial package configuration, Vite React entrypoint,
+  TypeScript configuration and REST-proxy pattern. Its example App was replaced.
+
+External packages keep their respective licences. In particular:
+  @qorechain/sdk 0.14.0 — Apache-2.0, QoreChain Association
+  @qorechain/qorex-types 0.1.0 — Apache-2.0, QoreChain Association
+  cosmjs-types — Apache-2.0, CosmJS contributors
+  React — MIT, Meta Platforms, Inc. and affiliates
+  Vite and Vitest — MIT, their respective contributors
+  Playwright — Apache-2.0, Microsoft Corporation
+
+No source, assets, code or subtitle samples were copied from caption-fold.
+The Lantern Workshop demonstration script and subtitles were created for Cue Check.
